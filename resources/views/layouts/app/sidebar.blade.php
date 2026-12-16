@@ -11,9 +11,21 @@
             </flux:sidebar.header>
 
             <flux:sidebar.nav>
-                <flux:sidebar.group :heading="__('Platform')" class="grid">
+                <flux:sidebar.group heading="Akademik" class="grid">
                     <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
-                        {{ __('Dashboard') }}
+                        Dashboard
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="user-group" :href="route('mahasiswa.index')" :current="request()->routeIs('mahasiswa.index')" wire:navigate>
+                        Mahasiswa
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="academic-cap" :href="route('dosen.index')" :current="request()->routeIs('dosen.index')" wire:navigate>
+                        Dosen
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="book-open" :href="route('matakuliah.index')" :current="request()->routeIs('matakuliah.index')" wire:navigate>
+                        Mata Kuliah
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="clipboard-document-check" :href="route('nilai.index')" :current="request()->routeIs('nilai.index')" wire:navigate>
+                        Nilai
                     </flux:sidebar.item>
                 </flux:sidebar.group>
             </flux:sidebar.nav>
